@@ -1,87 +1,172 @@
-# Leor Brenman's Profile
+<div align="center">
 
-After graduating with a Master's Degree in Electrical Engineering from [Rutgers University](https://www.rutgers.edu/), I worked as an Application Engineer and Field Application Engineer in the Semiconductor space. I worked for [Texas Instruments](https://www.ti.com), [Conexant](https://en.wikipedia.org/wiki/Conexant) and startups Sierra Semiconductor and SmartLink focusing on digital signal processing (DSP) hardware and programming in assembler and C, modems, voice over IP (VOIP), pre-sales support, technical training and technical publishing. In these roles, I sold to and supported companies such as: Sun Microsystems, Hewlett Packard, Motorola, Canon, Samsung, US-Robotics, Zoom Telephonics and many plugin card and laptop manufacturers in APAC.
+<img src="assets/engineering-header.svg" alt="Integration, APIs and applied AI" width="100%">
 
-Since 2007, I've worked as a Sales Engineer and Solution Architect in the Enterprise Software space working for Vaultus (acquired by Antenna which was acquired by [Pega Systems](https://www.pega.com/)) and Appcelerator (acquired by [Axway](https://www.axway.com/en)). I've focused on cross device mobile app development, mobile backend as a service (MBaaS), API development and Integrations (iPaaS). In these roles I helped close deals by fielding technical issues, creating and presenting compelling pre-sales and event demos, creating and delivering enablement material, such as blog posts, videos and training material as well as being the SME on several product areas including implementing PSO projects.  In these roles, I sold to, and supported companies such as: ING Bank, Schwab, Brown Brothers Harriman, Merril Lynch, Boehringer Ingelheim, Centene, Cargobase, Highmark, Regions Bank, ICW Group, Gesa Credit Union, LAM Research and Sopheon.
+# Leor Brenman
+### Principal Pre-Sales Architect · Integration · APIs · Applied AI
 
-AI Projects. These are projects that implement AI or leveraged AI during creation, or both:
-* [Amplify Fusion Unstructured Document Intelligence Pipeline](https://github.com/lbrenman/Amplify-Fusion-Unstructured-to-Structured-Classifer)
-* [Amplify Fusion AI Chat conversation API](https://github.com/lbrenman/fusion-ai-chat-conversation-api)
-  * Associated [Chat Web App](https://github.com/lbrenman/fusion-ai-chat-web-app-multi-auth)
-* [Claude Skill for Creating Mock API and Hosting in Github CodeSpace](https://github.com/lbrenman/api-project-generator-claude-skill)
-* [Claude Skill to create Amplify Fusion Java Services](https://github.com/lbrenman/claude-skill-samplify-fusion-java-services)
-* [Amplify Fusion LLM Request Classifer](https://github.com/lbrenman/Amplify-Fusion-LLM-Request-Classifer)
-* [NodeJS MCP](https://github.com/lbrenman/my-mcp-server) Server for use with Claude Desktop
-* AWS Comprehend, Comprehend Medical, Rekognition and Translate NodeJS Lambda based APIs exposed in the AWS API Gateway
-* NodeJS AWS Lambda function for handling AWS Marketplace Product entitlement service requests
-* NodeJS/Express mock data APIs with various paginations for Experimenting with different pagination scheme mapping such as Offset/Limit, PageNum/PageSIze and Token/PageSize for FDX Core API implementation
-* NodeJS/Express Detect Toxicity API using Tensorflow.js with Honeycomb OpenTelemetry support
-* Various OpenAPI Specifications for creating API’s in Amplify Fusion iPaaS
-* Java Services for Axway Amplify Fusion iPaaS for performing the following:
-    * AWS Comprehend, Comprehend Medical, Rekognition, Translate and Presigned S3 URL services for use in Fusion integrations and APIs
-    * HTML to PDF Conversion
-    * X12/EDI to JSON Conversion
-    * DataFaker Mock Data Generated
-    * Get Values from JSON Object Array
-* Useful services tailored for Github Codespace
-    * [Kafka Codespace](https://github.com/lbrenman/kafka-codespace)
-    * [Garage S3 Codespace](https://github.com/lbrenman/garage-codespace)
-    * [Kubernetes CodeSpace](https://github.com/lbrenman/k3d-codespace) using k3d and 15+ thoughful hands on labs to learn Kubernetes without Kubernetes
-    * [Keycloak](https://github.com/lbrenman/keycloak-dev-codespace) for SSO/API OAuth (e.g. for use with Amplify Fusion)
-    * [Envoy developer playground](https://github.com/lbrenman/envoy-starter-codespace) since Amplify Fusion leverages Envoy for ingress
-    * [Postgres developer playground](https://github.com/lbrenman/postgres-dev-codespace) for NodeJS API Development
-    * [MCP Server developer playground](https://github.com/lbrenman/my-mcp-server) using NodeJS with Claude Desktop support (MCP) and Web Client support (HTTP SSE)
-* [Amplify Fusion Support GPT](https://chatgpt.com/g/g-68422fb07074819187c9c99d22e4feac-fusion-support-assistant) with access to blog posts and videos
+**Connecting enterprise systems, APIs, cloud platforms, and intelligent agents.**
 
-Some of my APIs and integrations can be found below:
-* [Amplify Central Integration Utils](https://github.com/lbrenman/Amplify-Central-Integration-Utils-Project) - an Amplify Integration utilities project that makes it easy to create integrations to Amplify API Central/Marketplace such as the one's described [here](https://gist.github.com/lbrenman/ba9640a5b1650a68c13bb98991090725)
-* [Amplify Integration Axway Marketplace Product Subscription Notifier](https://github.com/lbrenman/Amplify-Integration-Marketplace-Product-Subscription-Notifier)
-* [Marketplace Review Moderation and API Compliance Notifiers](https://youtu.be/WsLu9aljXU0)
-* [Stock Quote/Watchlist API using Finnhub](https://github.com/lbrenman/ai-stockquote-fh)
-* [Facial Recognition API using Rekognition](https://github.com/lbrenman/face-rekognition-nodejs-lambda)
-* [Toxicity API using Tensorflow](https://github.com/lbrenman/nodejs-tensorflow-toxicity-api)
-* [Image Object Detection API using Tensorflow](https://github.com/lbrenman/coco-ssd-object-detection-api)
-* [Language Translation API using AWS Translate](https://github.com/lbrenman/my-lambda-javascript-apis)
-* [AWS Comprehend and AWS Comprehend Medical APIs](https://github.com/lbrenman/my-lambda-javascript-apis)
-* [AWS Rekognition APIs](https://github.com/lbrenman/my-lambda-javascript-apis)
-* [Image Moderation Demo](https://youtu.be/Niq0K9cK3Fc)
-* [Medication Adherence Demo](https://youtu.be/1Vz3aoFFZgs)
-* Full Stack Nodejs Web Apps
-  * [Face Recognition](https://github.com/lbrenman/facedetection-mobileapp-nodejs-express)
-  * [Stock Quote/Watch List](https://github.com/lbrenman/stock-app-nodejs)
-  * [Language Translator](https://github.com/lbrenman/translation-app-nodejs-spa)
-  * [Recognition Image Moderator](https://github.com/lbrenman/image-moderation-app-nodejs)
+[![GitHub followers](https://img.shields.io/github/followers/lbrenman?label=Follow&style=for-the-badge&logo=github&color=7c3aed)](https://github.com/lbrenman)
+[![Profile views](https://komarev.com/ghpvc/?username=lbrenman&style=for-the-badge&color=0891b2)](https://github.com/lbrenman)
 
-Some of my other projects can be found here:
-* [Hello Amplify Video Series](https://gist.github.com/lbrenman/f505c41599b67dd3141f2d71a2b9568d)
-  * Also on [Axway's YouTube Channel](https://www.youtube.com/playlist?list=PLSlCpG9zsECp6eGdEr4rH2Ig86b0g14U-)
-* M5 StackChan Projects
-  * [Stock Watchlist MCP Client](https://github.com/lbrenman/m5-stockchan-stock-watchlist-mcp-client)
-  * [Kitchen Sink Demo](https://github.com/lbrenman/m5-stackchan-kitchen-sink-demo)
-  * [MBTA Departures](https://github.com/lbrenman/m5-stackchan-mbta-departures)
-* [Amazon Alexa Skills](https://gist.github.com/lbrenman/a7c16fb53f3b1171aed09055f5b3be36)
-* [API’s](https://gist.github.com/lbrenman/5175fc150ce49c6fd5eae9084a3e6b07)
-* [Github Repos](https://github.com/lbrenman?tab=repositories)
-* [DockerHub Images](https://hub.docker.com/u/lbrenman)
-* [npm modules](https://www.npmjs.com/settings/lbrenman/packages)
-* [Axway Blog Posts](https://blog.axway.com/?s=leor+brenman)
-* [Featured Projects (LinkedIn)](https://www.linkedin.com/in/leorbrenman/#Featured)
-* [Mobile Applications](https://www.youtube.com/watch?v=dOfq4Vmq7Jg&list=PLrzsSWqqNjrkoPhryHTccJjbBp0fm2tWv)
-* [Texas Instruments Application Notes](https://www.ti.com/sitesearch/en-us/docs/universalsearch.tsp?langPref=en-US#q=leor%20brenman)
+[Integration & APIs](#integration--api-architecture) · [AI & MCP](#ai--agentic-systems) · [Cloud Labs](#cloud-native--developer-playgrounds) · [IoT](#iot--maker-projects) · [Career](#career)
 
-<!--
-**lbrenman/lbrenman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## `> profile`
 
-### Hi there 👋
--->
+I’m a technology leader and hands-on solution architect with a background spanning semiconductor engineering, enterprise software, mobile platforms, APIs, and integration.
+
+I began in semiconductor applications engineering after earning a **Master’s degree in Electrical Engineering from Rutgers University**, working across DSP hardware, embedded programming, modems, and VoIP. Since 2007, my focus has been enterprise software—as a Sales Engineer and Solution Architect helping customers understand, adopt, and build with mobile, API, and integration technologies.
+
+Today, I work at the intersection of **enterprise integration, API ecosystems, cloud-native platforms, and applied AI**. I enjoy turning complex ideas into practical demonstrations, reusable tools, technical enablement, and working prototypes.
+
+## `> areas_of_exploration`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Integration & API architecture
+- Axway Amplify Integration / Fusion
+- API design, orchestration, and lifecycle
+- Amplify Central and Marketplace integrations
+- Multipattern integration architectures
+- OpenAPI, Java services, and Node.js APIs
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ AI & agentic systems
+- Model Context Protocol (MCP)
+- LLM-powered workflows and document intelligence
+- AI chat and conversation APIs
+- Claude Desktop and developer skills
+- AWS AI services and model integrations
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Cloud-native engineering
+- Kubernetes, k3d, and Codespaces
+- Docker and developer playgrounds
+- PostgreSQL and data services
+- Keycloak, OAuth, and identity
+- Envoy and API ingress
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ IoT & maker projects
+- M5Stack / Stack-chan
+- MCP-connected hardware experiments
+- Stock watchlist and transit information
+- Small devices as interfaces to APIs and AI
+
+</td>
+</tr>
+</table>
+
+## `> featured_work`
+
+A selection of hands-on projects. The repositories contain implementation details, demos, prompts, configuration, and supporting materials.
+
+### AI & agentic systems
+
+| Project | What it explores |
+|---|---|
+| [Unstructured-to-Structured Document Classifier](https://github.com/lbrenman/Amplify-Fusion-Unstructured-to-Structured-Classifer) | Document intelligence pipeline using Amplify Fusion, PDF parsing, an LLM, structured JSON, and PostgreSQL |
+| [Amplify Fusion AI Chat Conversation API](https://github.com/lbrenman/fusion-ai-chat-conversation-api) | Conversational AI API patterns with Amplify Fusion |
+| [Node.js MCP Server](https://github.com/lbrenman/my-mcp-server) | MCP tools for Claude Desktop and a web client, including a Codespaces-friendly playground |
+| [Claude API Project Generator Skill](https://github.com/lbrenman/api-project-generator-claude-skill) | Using Claude skills to scaffold API projects |
+
+### Integration & API architecture
+
+| Project | What it explores |
+|---|---|
+| [Amplify Central Integration Utilities](https://github.com/lbrenman/Amplify-Central-Integration-Utils-Project) | Utilities for integrating with Amplify Central and Marketplace |
+| [Marketplace Product Subscription Notifier](https://github.com/lbrenman/Amplify-Integration-Marketplace-Product-Subscription-Notifier) | Event-driven marketplace subscription notification |
+| [Stock Quote & Watchlist API](https://github.com/lbrenman/ai-stockquote-fh) | API integration using Finnhub data |
+| [AWS Lambda JavaScript APIs](https://github.com/lbrenman/my-lambda-javascript-apis) | Node.js APIs using AWS Lambda and AWS services |
+
+### AI services, vision & moderation
+
+| Project | What it explores |
+|---|---|
+| [AWS Rekognition Face Recognition API](https://github.com/lbrenman/face-rekognition-nodejs-lambda) | Serverless image and face analysis with AWS Rekognition |
+| [TensorFlow Toxicity API](https://github.com/lbrenman/nodejs-tensorflow-toxicity-api) | Node.js, Express, TensorFlow.js, and toxicity detection |
+| [Image Object Detection API](https://github.com/lbrenman/coco-ssd-object-detection-api) | Object detection using TensorFlow.js and COCO-SSD |
+
+### Cloud-native & developer playgrounds
+
+| Project | What it explores |
+|---|---|
+| [Kubernetes / k3d Codespace](https://github.com/lbrenman/k3d-codespace) | Hands-on Kubernetes learning environment |
+| [Keycloak Developer Codespace](https://github.com/lbrenman/keycloak-dev-codespace) | Identity, SSO, and OAuth experimentation |
+| [Envoy Starter Codespace](https://github.com/lbrenman/envoy-starter-codespace) | Envoy configuration and API ingress exploration |
+| [PostgreSQL Developer Codespace](https://github.com/lbrenman/postgres-dev-codespace) | PostgreSQL playground for API development |
+
+### IoT & maker projects
+
+| Project | What it explores |
+|---|---|
+| [M5 Stack-chan Stock Watchlist MCP Client](https://github.com/lbrenman/m5-stockchan-stock-watchlist-mcp-client) | A physical device acting as an MCP client |
+| [M5 Stack-chan Kitchen Sink Demo](https://github.com/lbrenman/m5-stackchan-kitchen-sink-demo) | Experiments and capabilities for Stack-chan |
+| [M5 Stack-chan MBTA Departures](https://github.com/lbrenman/m5-stackchan-mbta-departures) | Transit information on a small hardware display |
+
+## `> career_timeline`
+
+- **Semiconductor applications engineering** — Texas Instruments, Conexant, Sierra Semiconductor, and SmartLink. DSP hardware and software, assembler and C, modems, VoIP, technical support, training, and publishing.
+- **Enterprise software and mobile** — Vaultus / Antenna / Pegasystems and Appcelerator. Cross-device mobile applications, mobile backend services, customer demonstrations, and solution architecture.
+- **Integration and API platforms** — Axway. API development and management, integration architecture, customer enablement, technical demonstrations, and enterprise solution design.
+- **Current technical interests** — AI-assisted integration, MCP, agentic workflows, cloud-native developer environments, and practical AI demonstrations.
+
+## `> technology_toolbox`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,java,js,nodejs,python,postgres,git,github,vscode&perline=7" alt="Technology icons">
+
+</div>
+
+## `> github_telemetry`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=lbrenman&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0d1117&title_color=7dd3fc&icon_color=a78bfa&text_color=c9d1d9" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lbrenman&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9" alt="Most used languages">
+
+<img src="https://streak-stats.demolab.com?user=lbrenman&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=7DD3FC&currStreakLabel=7DD3FC" alt="GitHub contribution streak">
+
+</div>
+
+## `> contribution_matrix`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/lbrenman/lbrenman/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
+
+</div>
+
+## `> 3d_activity`
+
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" width="100%">
+
+</div>
+
+---
+
+<div align="center">
+
+**APIs connect systems. Integration connects capabilities. AI adds new possibilities.**
+
+<sub>Exploring what becomes possible when enterprise integration meets intelligent automation.</sub>
+
+</div>
