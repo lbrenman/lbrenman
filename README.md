@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/engineering-header.svg" alt="Integration, APIs and applied AI" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-wabi-sabi-dark.svg">
+  <img src="assets/header-wabi-sabi-light.svg" alt="Leor Brenman: Principal Pre-Sales Architect II, APIs, integration and applied AI" width="100%">
+</picture>
 
 # Leor Brenman
 ### Principal Pre-Sales Architect II · APIs · Integration · Applied AI
