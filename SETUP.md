@@ -1,32 +1,22 @@
-# Refreshing your existing GitHub profile
+# How this profile repository works
 
-This package is designed for your existing public profile repository:
-https://github.com/lbrenman/lbrenman
+The profile page is `README.md` in https://github.com/lbrenman/lbrenman.
 
-## What's included
+## Files
 
-- `README.md` — redesigned profile page based on the career history and project links in your current README.
-- `assets/engineering-header.svg` — custom dark technical banner.
-- `.github/workflows/snake.yml` — daily contribution-snake generation to the `output` branch.
-- `.github/workflows/profile-3d.yml` — daily 3D contribution visualization.
-- `REVIEW-NOTES.md` — what was carried forward and what to verify.
+- `README.md`: the profile page.
+- `assets/header-wabi-sabi-{light,dark}.svg`: header banner.
+- `assets/h-*.svg`, `assets/card-*.svg`, `assets/btn-*.svg`: section headings, featured project cards and contact buttons. Each has a light and a dark version, picked with `<picture>` and `prefers-color-scheme`.
+- `assets/history-{light,dark}.svg`: the GitHub history timeline. Generated; don't edit by hand.
+- `scripts/history.py`: draws the timeline from the GitHub search API. Run `python3 scripts/history.py` to redraw locally.
+- `.github/workflows/history.yml`: redraws the timeline every day and commits it if anything changed. It can also be run by hand from the Actions tab.
+- `assets/engineering-header.svg`: the previous navy banner, kept for reference.
 
-## Safe installation
+## Requirements
 
-1. Download and unzip this package.
-2. Open your existing `lbrenman/lbrenman` repository.
-3. Download a copy of your current `README.md` first, so you have an easy rollback.
-4. Upload/replace `README.md` and add the `assets` and `.github/workflows` directories from this package.
-5. In **Settings → Actions → General → Workflow permissions**, select **Read and write permissions** and save.
-6. Open **Actions** and manually run both workflows once.
-7. After the snake workflow completes, the animated snake should be published on the `output` branch. The 3D workflow should create `profile-3d-contrib` SVGs on `main`.
+In **Settings → Actions → General → Workflow permissions**, keep **Read and write permissions** selected so the workflow can commit the timeline. No personal access token is needed.
 
-No personal access token is required for these workflows when the repository's built-in `GITHUB_TOKEN` has the permissions above.
+## Notes
 
-## Before publishing
-
-- Check the professional wording and timeline for accuracy.
-- Review every featured project and decide whether it should remain prominent.
-- Some profile statistics are delivered by third-party services and can be temporarily unavailable or rate-limited.
-- Contribution visualizations reflect GitHub's contribution data; they do not represent all work performed.
-- This package does not change any other repositories.
+- The timeline's topic colours come from words in each repository name (for example `mcp`, `agent`, `codespace`, `esp32`), set in `KINDS` in `scripts/history.py`.
+- The `output` branch was used by the retired contribution-snake workflow and can be deleted.
