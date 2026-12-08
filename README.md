@@ -7,7 +7,7 @@
 
 <br>
 
-<em>I build working demos that make enterprise software click for the people buying it, selling it and using it.</em>
+<em>I build awesome demos that make enterprise software click for the people buying it, selling it and using it.</em>
 
 <a href="mailto:lbrenman99@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email lbrenman99@hotmail.com" height="40"></picture></a>
 <a href="https://www.linkedin.com/in/leorbrenman/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
