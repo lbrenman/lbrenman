@@ -12,7 +12,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-100%2B_how--to_videos-0891b2?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLSlCpG9zsECp6eGdEr4rH2Ig86b0g14U-)
 [![Axway Blog](https://img.shields.io/badge/Blog-blog.axway.com-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://blog.axway.com/?s=leor+brenman)
 
-[Now building](#-now_building) · [Featured](#-featured_projects) · [Then & now](#-then_and_now) · [Enablement](#-demos_and_enablement) · [Career](#-career) · [More work](#-more_work)
+[Now building](#--now_building) · [Featured](#--featured_projects) · [Then & now](#--then_and_now) · [Enablement](#--demos_and_enablement) · [Career](#--career) · [More work](#--more_work)
 
 </div>
 
