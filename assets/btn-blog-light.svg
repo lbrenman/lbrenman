@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="46" viewBox="0 0 160 46" role="img" aria-label="Axway blog">
+<defs><filter id="ink" x="-5%" y="-50%" width="110%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+<rect x="1" y="1" width="158" height="44" rx="22" fill="#f5efe3" stroke="#d9cfbd" stroke-width="1.5"/>
+<rect x="16" y="16" width="14" height="14" rx="2" fill="#b91c1c" filter="url(#ink)"/>
+<text x="40" y="28" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#1f1d1a">Axway blog<tspan fill="#8a8274" font-weight="400"></tspan></text>
+</svg>

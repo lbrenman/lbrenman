@@ -5,29 +5,22 @@
   <img src="assets/header-wabi-sabi-light.svg" alt="Leor Brenman: Principal Pre-Sales Architect II, APIs, integration and applied AI" width="100%">
 </picture>
 
-# Leor Brenman
-### Principal Pre-Sales Architect II · APIs · Integration · Applied AI
+<br>
 
-**I build working demos that make enterprise software click for the people buying it, selling it and using it.**
+<em>I build working demos that make enterprise software click for the people buying it, selling it and using it.</em>
 
-[![Email](https://img.shields.io/badge/Email-lbrenman99%40hotmail.com-0891b2?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:lbrenman99@hotmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-leorbrenman-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leorbrenman/)
-[![YouTube](https://img.shields.io/badge/YouTube-100%2B_how--to_videos-0891b2?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLSlCpG9zsECp6eGdEr4rH2Ig86b0g14U-)
-[![Axway Blog](https://img.shields.io/badge/Blog-blog.axway.com-7c3aed?style=for-the-badge&logo=rss&logoColor=white)](https://blog.axway.com/?s=leor+brenman)
-
-[Now building](#--now_building) · [Featured](#--featured_projects) · [Then & now](#--then_and_now) · [Enablement](#--demos_and_enablement) · [Career](#--career) · [More work](#--more_work)
+<a href="mailto:lbrenman99@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email lbrenman99@hotmail.com" height="40"></picture></a>
+<a href="https://www.linkedin.com/in/leorbrenman/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+<a href="https://www.youtube.com/playlist?list=PLSlCpG9zsECp6eGdEr4rH2Ig86b0g14U-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-youtube-dark.svg"><img src="assets/btn-youtube-light.svg" alt="YouTube: 100+ how-to videos" height="40"></picture></a>
+<a href="https://blog.axway.com/?s=leor+brenman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-dark.svg"><img src="assets/btn-blog-light.svg" alt="Axway blog" height="40"></picture></a>
 
 </div>
-
----
-
-## `> about`
 
 I'm a hands-on pre-sales architect with current, practical experience in **APIs, integration, AI and enterprise software**. I turn new technology into demonstrations, tools and enablement content that help prospects, customers and colleagues see the value of the software quickly.
 
 I started as an electrical engineer writing DSP code at Texas Instruments. Since 2007 I've been a sales engineer and solution architect in enterprise software: mobile, then APIs, and now iPaaS, MCP servers and AI agents. I still build what I demo.
 
-## `> now_building`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-now-building-dark.svg"><img src="assets/h-now-building-light.svg" alt="Now building" width="100%"></picture>
 
 - **Amplify Fusion iPaaS** integrations and APIs, including AI document processing, voice AI and streaming (SSE) patterns
 - **MCP servers and A2A agents** that connect LLMs to real enterprise APIs
@@ -35,17 +28,19 @@ I started as an electrical engineer writing DSP code at Texas Instruments. Since
 - **GitHub Codespaces playgrounds** for Kafka, Kubernetes, Keycloak, Envoy, Splunk, KrakenD and more
 - **ESP32 and M5Stack StackChan devices** as friendly front ends for APIs and AI
 
-## `> featured_projects`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-featured-dark.svg"><img src="assets/h-featured-light.svg" alt="Featured projects" width="100%"></picture>
 
-| Project | What it shows |
-|---|---|
-| [API Test Tool](https://github.com/lbrenman/api-test-tool) | A practical tool for API and integration development |
-| [Stock Watchlist Agent](https://github.com/lbrenman/stock-watchlist-agent) | An AI agent over a stock watchlist, backed by a [Fusion MCP server](https://github.com/lbrenman/Amplify-Fusion-Stock-Watch-List-MCP) and a [StackChan MCP client](https://github.com/lbrenman/m5-stockchan-stock-watchlist-mcp-client) |
-| [PDF Invoice Processor](https://github.com/lbrenman/Amplify-Fusion-PDF-Invoice-Processor) | AI document processing as an iPaaS integration; see also the [unstructured-to-structured classifier](https://github.com/lbrenman/Amplify-Fusion-Unstructured-to-Structured-Classifer) |
-| [Voice AI Chat API](https://github.com/lbrenman/Amplify-Fusion-Voice-AI-Chat-API-using-Mistral-Speech-and-Transcribe-Services-and-Groq) | Speech in, speech out through Fusion with Mistral and Groq, plus an [ESP32 voice client](https://github.com/lbrenman/ESP32-S3-1-75C-fusion-voice-chat) |
-| [A2A Travel Packing & Weather Agents](https://github.com/lbrenman/a2a-travelpacking-weather-agents) | Agent-to-agent collaboration, fronted by a [Fusion agents proxy](https://github.com/lbrenman/Amplify-Fusion-Trip-Packing-Agents-Proxy) |
+<p>
+<a href="https://github.com/lbrenman/api-test-tool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-api-test-tool-dark.svg"><img src="assets/card-api-test-tool-light.svg" alt="API Test Tool" width="49%"></picture></a>
+<a href="https://github.com/lbrenman/stock-watchlist-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stock-watchlist-agent-dark.svg"><img src="assets/card-stock-watchlist-agent-light.svg" alt="Stock Watchlist Agent" width="49%"></picture></a>
+<a href="https://github.com/lbrenman/Amplify-Fusion-PDF-Invoice-Processor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pdf-invoice-processor-dark.svg"><img src="assets/card-pdf-invoice-processor-light.svg" alt="PDF Invoice Processor" width="49%"></picture></a>
+<a href="https://github.com/lbrenman/Amplify-Fusion-Voice-AI-Chat-API-using-Mistral-Speech-and-Transcribe-Services-and-Groq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-ai-chat-dark.svg"><img src="assets/card-voice-ai-chat-light.svg" alt="Voice AI Chat API" width="49%"></picture></a>
+<a href="https://github.com/lbrenman/a2a-travelpacking-weather-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-a2a-agents-dark.svg"><img src="assets/card-a2a-agents-light.svg" alt="A2A Travel Packing and Weather Agents" width="49%"></picture></a>
+</p>
 
-## `> then_and_now`
+<sub>Related: <a href="https://github.com/lbrenman/Amplify-Fusion-Stock-Watch-List-MCP">Fusion stock watchlist MCP server</a> · <a href="https://github.com/lbrenman/m5-stockchan-stock-watchlist-mcp-client">StackChan MCP client</a> · <a href="https://github.com/lbrenman/Amplify-Fusion-Unstructured-to-Structured-Classifer">unstructured-to-structured classifier</a> · <a href="https://github.com/lbrenman/ESP32-S3-1-75C-fusion-voice-chat">ESP32 voice client</a> · <a href="https://github.com/lbrenman/Amplify-Fusion-Trip-Packing-Agents-Proxy">Fusion agents proxy</a></sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-then-and-now-dark.svg"><img src="assets/h-then-and-now-light.svg" alt="Then and now" width="100%"></picture>
 
 I keep rebuilding the same ideas as the technology changes. It's the fastest way I know to understand what's actually new.
 
@@ -56,7 +51,7 @@ I keep rebuilding the same ideas as the technology changes. It's the fastest way
 | Voice | [Amazon Alexa skills](https://gist.github.com/lbrenman/a7c16fb53f3b1171aed09055f5b3be36) (2017 to 2018) | [Fusion voice AI chat](https://github.com/lbrenman/Amplify-Fusion-AI-Voice-Chat-Demo-Using-Mistral) with an [ESP32 client](https://github.com/lbrenman/ESP32-S3-1-75C-fusion-voice-chat) |
 | Hardware | TI floating-point DSPs (1989), TI SensorTag weather app (2014) | [ESP32-S3 Fusion apps](https://github.com/lbrenman/esp32-s3-1-75c-fusion-apps), [StackChan demos](https://github.com/lbrenman/m5-stackchan-kitchen-sink-demo) |
 
-## `> demos_and_enablement`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-enablement-dark.svg"><img src="assets/h-enablement-light.svg" alt="Demos and enablement" width="100%"></picture>
 
 - **[Axway Amplify Fusion demo series](https://www.youtube.com/playlist?list=PLSlCpG9zsECp6eGdEr4rH2Ig86b0g14U-):** 100+ how-to videos on Amplify Fusion iPaaS and AI Gateway
 - **[Amplify Fusion getting started video series](https://gist.github.com/lbrenman/f505c41599b67dd3141f2d71a2b9568d)**
@@ -70,7 +65,7 @@ I keep rebuilding the same ideas as the technology changes. It's the fastest way
 - **Axway Innovation Lab** and the **Imagine Bank** keynote demo at Axway's Imagine summit
 - **Featured projects and older demos** on [LinkedIn](https://www.linkedin.com/in/leorbrenman/)
 
-## `> career`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-career-dark.svg"><img src="assets/h-career-light.svg" alt="Career" width="100%"></picture>
 
 | When | Where | Role and highlights |
 |---|---|---|
@@ -84,7 +79,7 @@ I keep rebuilding the same ideas as the technology changes. It's the fastest way
 
 **Education:** MS and BS in Electrical Engineering, [Rutgers University](https://www.rutgers.edu/) (Tau Beta Pi, Eta Kappa Nu) · Certificate in Graphic Design, School of the Museum of Fine Arts, Boston
 
-## `> more_work`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-work-dark.svg"><img src="assets/h-more-work-light.svg" alt="More work" width="100%"></picture>
 
 <details>
 <summary><b>AI projects</b></summary>
@@ -158,33 +153,22 @@ I keep rebuilding the same ideas as the technology changes. It's the fastest way
 
 </details>
 
-## `> toolbox`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" alt="Activity" width="100%"></picture>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,java,js,nodejs,python,postgres,git,github,vscode&perline=7" alt="Technology icons">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbrenman/lbrenman/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/lbrenman/lbrenman/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,java,js,nodejs,python,postgres,git,github,vscode&perline=13&theme=dark">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,java,js,nodejs,python,postgres,git,github,vscode&perline=13&theme=light" alt="Technology icons" width="80%">
+</picture>
 
 </div>
 
-## `> github_activity`
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lbrenman&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0d1117&title_color=7dd3fc&icon_color=a78bfa&text_color=c9d1d9" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lbrenman&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9" alt="Most used languages">
-
-<img src="https://raw.githubusercontent.com/lbrenman/lbrenman/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" width="100%">
-
-</div>
-
----
-
-<div align="center">
-
-**APIs connect systems. Integration connects capabilities. AI adds new possibilities.**
-
-<sub>Say hello: <a href="mailto:lbrenman99@hotmail.com">lbrenman99@hotmail.com</a></sub>
-
+<sub>APIs connect systems. Integration connects capabilities. AI adds new possibilities.</sub>
 </div>
