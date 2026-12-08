@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-label="Activity">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-label="GitHub history">
 <defs><filter id="ink" x="-5%" y="-50%" width="110%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="3" seed="26"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></defs>
 <rect x="4" y="24" width="14" height="14" rx="2" fill="#b91c1c" filter="url(#ink)"/>
-<text x="34" y="42" font-family="Georgia,'Times New Roman',serif" font-size="32" fill="#efe8da">Activity</text>
-<path d="M34 58 C100 55 150 60 200 56" fill="none" stroke="#efe8da" stroke-width="3" stroke-linecap="round" opacity=".45" filter="url(#ink)"/>
-<path d="M226 40 C600 38 900 42 1190 39" fill="none" stroke="#3a362f" stroke-width="2" stroke-linecap="round" filter="url(#ink)"/>
+<text x="34" y="42" font-family="Georgia,'Times New Roman',serif" font-size="32" fill="#efe8da">GitHub history</text>
+<path d="M34 58 C141 55 222 60 302 56" fill="none" stroke="#efe8da" stroke-width="3" stroke-linecap="round" opacity=".45" filter="url(#ink)"/>
+<path d="M328 40 C600 38 900 42 1190 39" fill="none" stroke="#3a362f" stroke-width="2" stroke-linecap="round" filter="url(#ink)"/>
 </svg>

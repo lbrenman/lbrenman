@@ -153,13 +153,13 @@ I keep rebuilding the same ideas as the technology changes. It's the fastest way
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" alt="Activity" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" alt="GitHub history" width="100%"></picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbrenman/lbrenman/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/lbrenman/lbrenman/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/history-dark.svg">
+  <img src="assets/history-light.svg" alt="Timeline of every public GitHub repository, by month and topic" width="100%">
 </picture>
 
 <picture>
