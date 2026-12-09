@@ -7,7 +7,7 @@
 
 <br>
 
-<em>I build awesome demos that make enterprise software click for the people buying it, selling it and using it.</em>
+<em>I build compelling demos that makes enterprise software click for the people buying it, selling it and using it. Currently leveraging agentic coding in many of my demos.</em>
 
 <a href="mailto:lbrenman99@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email lbrenman99@hotmail.com" height="40"></picture></a>
 <a href="https://www.linkedin.com/in/leorbrenman/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
@@ -16,7 +16,7 @@
 
 </div>
 
-I'm a hands-on pre-sales architect with current, practical experience in **APIs, integration, AI and enterprise software**. I turn new technology into demonstrations, tools and enablement content that help prospects, customers and colleagues see the value of the software quickly.
+I'm a hands-on pre-sales architect with current, practical experience in **APIs, Integration, AI and Enterprise Software**. I turn new technology into demonstrations, tools and enablement content that help prospects, customers and colleagues see the value of the software quickly.
 
 I started as an electrical engineer writing DSP code at Texas Instruments. Since 2007 I've been a sales engineer and solution architect in enterprise software: mobile, then APIs, and now iPaaS, MCP servers and AI agents. I still build what I demo.
 
