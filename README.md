@@ -12,7 +12,6 @@
 <a href="mailto:lbrenman99@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email lbrenman99@hotmail.com" height="40"></picture></a>
 <a href="https://www.linkedin.com/in/leorbrenman/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
 <a href="https://www.youtube.com/playlist?list=PLSlCpG9zsECp6eGdEr4rH2Ig86b0g14U-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-youtube-dark.svg"><img src="assets/btn-youtube-light.svg" alt="YouTube: 100+ how-to videos" height="40"></picture></a>
-<a href="https://blog.axway.com/?s=leor+brenman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-dark.svg"><img src="assets/btn-blog-light.svg" alt="Axway blog" height="40"></picture></a>
 
 </div>
 
