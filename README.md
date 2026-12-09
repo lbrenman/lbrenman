@@ -15,9 +15,9 @@
 
 </div>
 
-I'm a hands-on pre-sales architect with current, practical experience in **APIs, Integration, AI and Enterprise Software**. I turn new technology into demonstrations, tools and enablement content that help prospects, customers and colleagues see the value of the software quickly.
+I'm a hands-on Principal Pre-Sales Architect with current, practical experience in **APIs, Integration, AI and Enterprise Software**. I turn new technology into demonstrations, tools and enablement content that help prospects, customers and colleagues see the value of the software quickly.
 
-I started as an electrical engineer writing DSP code at Texas Instruments. Since 2007 I've been a sales engineer and solution architect in enterprise software: mobile, then APIs, and now iPaaS, MCP servers and AI agents. I still build what I demo.
+I started my career as an electrical engineer writing DSP code at Texas Instruments. Since 2007 I've been a sales engineer and solution architect in enterprise software: mobile, then APIs, and now iPaaS, MCP servers and AI agents. I still build what I demo.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-now-building-dark.svg"><img src="assets/h-now-building-light.svg" alt="Now building" width="100%"></picture>
 
